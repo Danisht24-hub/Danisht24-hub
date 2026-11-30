@@ -4,86 +4,104 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:312e81,100:7c3aed&height=230&section=header&text=Danish%20Thakur&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=20"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Computer+Science+Undergraduate;IIIT+Kalyani+%7C+Class+of+2029;Exploring+AI+%26+Machine+Learning;Building+Intelligent+Applications;Designing+Meaningful+Digital+Experiences;Learn.+Design.+Build.+Repeat." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Computer+Science+Undergraduate;IIIT+Kalyani+%7C+Class+of+2029;Exploring+AI+%26+Machine+Learning;Building+Intelligent+Applications;Designing+Meaningful+Digital+Experiences;Frontend+%7C+Backend+%7C+AI" alt="Typing SVG"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Danisht24-hub&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS)
+<!-- ==================== CONTACT ==================== -->
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Danish%20Thakur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danisht24)
+
+[![Instagram](https://img.shields.io/badge/Instagram-danish__t24-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/danish_t24/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Danisht24--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danisht24-hub)
+
+<br/>
 
 ![Education](https://img.shields.io/badge/IIIT-Kalyani-312e81?style=for-the-badge)
 ![Graduation](https://img.shields.io/badge/Class%20of-2029-7c3aed?style=for-the-badge)
 ![CGPA](https://img.shields.io/badge/CGPA-8.5-0891b2?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Always%20Learning-16a34a?style=for-the-badge)
 
 </div>
+
+---
 
 <!-- ==================== ABOUT ==================== -->
 
 ## ⚡ About Me
 
-I'm a Computer Science and Engineering undergraduate at
-**Indian Institute of Information Technology, Kalyani (2025–2029)**.
+I am a Computer Science and Engineering undergraduate at
+**Indian Institute of Information Technology, Kalyani (2025–2029)**,
+interested in artificial intelligence, software development,
+system design and creative technology.
 
-I enjoy exploring the intersection of artificial intelligence,
-software development, design and creativity.
+I enjoy exploring different domains of computer science through
+hands-on projects, experimentation and continuous learning.
 
-My approach to technology is driven by curiosity and hands-on
-experimentation. I believe that exploring different domains of
-computer science is an essential part of becoming a versatile
-engineer.
-
-I am currently interested in:
-
-- Artificial Intelligence & Machine Learning
-- Generative AI, LLMs & AI Agents
-- Frontend and Backend Development
-- UI/UX Design
-- Software Architecture & System Design
-- Robotics
-- Intelligent Automation
-- Digital Content Creation
+My interests extend beyond conventional software development
+to intelligent automation, visual design, robotics and
+AI-powered applications.
 
 ```python
 class Developer:
 
     name = "Danish Thakur"
     university = "IIIT Kalyani"
-    degree = "B.Tech CSE"
+    degree = "B.Tech Computer Science and Engineering"
     graduation = 2029
 
     interests = {
-        "AI": ["Machine Learning", "LLMs", "AI Agents"],
-        "Development": ["Frontend", "Backend", "System Design"],
-        "Creative": ["UI/UX", "Video Editing", "Visual Design"],
-        "Engineering": ["Robotics", "Automation"]
+        "AI": [
+            "Machine Learning",
+            "Generative AI",
+            "Large Language Models",
+            "AI Agents"
+        ],
+
+        "Development": [
+            "Frontend Development",
+            "Backend Engineering",
+            "System Design"
+        ],
+
+        "Creative": [
+            "UI/UX Design",
+            "Video Editing",
+            "Visual Content Creation"
+        ],
+
+        "Engineering": [
+            "Robotics",
+            "Automation",
+            "Software Engineering"
+        ]
     }
 
-    philosophy = "Learn. Design. Build. Repeat."
-
-    def current_goal(self):
-        return "Explore the possibilities of computer science"
+    current_goal = "Explore diverse fields of computer science"
 
 
 me = Developer()
 ```
 
-<!-- ==================== AREAS OF INTEREST ==================== -->
+---
 
-## 🔭 Exploring the World of Computer Science
+<!-- ==================== INTERESTS ==================== -->
+
+## 🔭 Areas of Interest
 
 <table>
-<tr>
 
+<tr>
 <td width="50%" valign="top">
 
-### 🧠 Artificial Intelligence
+### 🧠 Artificial Intelligence & ML
 
+- Machine Learning
 - Generative AI
 - Large Language Models
-- Machine Learning
 - AI Agents
-- AI output evaluation
-- Intelligent automation
+- AI Output Evaluation
+- Intelligent Automation
 
 </td>
 
@@ -91,46 +109,45 @@ me = Developer()
 
 ### 💻 Software Development
 
-- Frontend development
-- Backend engineering
+- Frontend Development
+- Backend Engineering
 - REST APIs
-- Database systems
-- System design
-- Application development
+- Database Systems
+- System Design
+- Full-Stack Applications
 
 </td>
-
 </tr>
-<tr>
 
+<tr>
 <td width="50%" valign="top">
 
-### 🎨 Design & Creativity
+### 🎨 Design & Creative Technology
 
-- UI/UX design
-- Figma prototyping
-- Visual content creation
-- Video editing
-- Digital experiences
-- Visual quality evaluation
+- UI/UX Design
+- Figma Prototyping
+- Visual Content Creation
+- Video Editing
+- Digital Experiences
 
 </td>
 
 <td width="50%" valign="top">
 
-### ⚙️ Engineering
+### ⚙️ Engineering & Robotics
 
 - Robotics
 - Automation
-- Computer science fundamentals
-- Problem solving
-- Computational thinking
-- Technical experimentation
+- Computational Thinking
+- Problem Solving
+- Software Architecture
 
 </td>
-
 </tr>
+
 </table>
+
+---
 
 <!-- ==================== FEATURED PROJECT ==================== -->
 
@@ -138,37 +155,38 @@ me = Developer()
 
 <div align="center">
 
-# ClipForge AI
+<h2>ClipForge AI</h2>
 
 ### AI-Powered Video Clipping & Automated Publishing Framework
 
 ![Version](https://img.shields.io/badge/Version-v0.3.0-7c3aed?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![CUDA](https://img.shields.io/badge/NVIDIA-CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Alpha-orange?style=for-the-badge)
 
 </div>
 
-ClipForge AI is a modular multimedia automation framework
-that transforms long-form videos into short-form vertical content
-through AI-assisted processing, GPU-accelerated editing and
-automated publishing infrastructure.
+ClipForge AI is a modular, AI-powered multimedia processing
+framework designed to transform long-form videos into short-form
+vertical content through automated transcription, highlight
+detection, video editing and publishing.
 
 ### Core Features
 
-- Local and remote video ingestion
-- Faster-whisper speech transcription
-- Automatic highlight detection
-- Vertical video generation
-- Animated word-by-word captions
-- GPU-accelerated video rendering
-- Automated publishing metadata
-- Persistent SQLite publishing queues
-- SHA-256 duplicate detection
-- YouTube OAuth 2.0 authentication
-- Resumable private video uploads
-- Automated publishing workers
-- Network fault handling
+- Local and remote video ingestion.
+- Faster-whisper speech transcription.
+- Automatic highlight detection.
+- Vertical video generation.
+- Animated word-by-word subtitles.
+- GPU-accelerated video rendering.
+- Automatic titles, descriptions and hashtags.
+- Persistent SQLite publishing queues.
+- SHA-256 duplicate detection.
+- YouTube OAuth 2.0 authentication.
+- Resumable private YouTube uploads.
+- Continuous publishing worker.
+- Network fault handling.
 
 ### System Architecture
 
@@ -186,6 +204,13 @@ flowchart TD
     I --> J[SQLite Publishing Queue]
     J --> K[Publishing Worker]
     K --> L[YouTube API]
+
+    style A fill:#312e81,color:#ffffff
+    style D fill:#7c3aed,color:#ffffff
+    style E fill:#7c3aed,color:#ffffff
+    style H fill:#166534,color:#ffffff
+    style J fill:#312e81,color:#ffffff
+    style L fill:#991b1b,color:#ffffff
 ```
 
 <div align="center">
@@ -194,9 +219,11 @@ flowchart TD
 
 </div>
 
+---
+
 <!-- ==================== OTHER PROJECTS ==================== -->
 
-## 📂 Other Projects & Experiments
+## 📂 Projects & Experiments
 
 <table>
 
@@ -205,13 +232,13 @@ flowchart TD
 
 ### 🌐 College Events Website
 
-Developed a professional website for college events,
-combining frontend development with UI/UX design.
+Developed a website for college events, combining
+frontend development and UI/UX design.
 
 **Focus Areas**
 
-- Interface design
 - Website development
+- Interface design
 - Visual consistency
 - Digital event experiences
 
@@ -221,18 +248,17 @@ combining frontend development with UI/UX design.
 
 ### 🎨 UI/UX & Frontend Development
 
-Designed interfaces in Figma and implemented them
-using frontend development concepts.
+Designed interfaces using Figma and implemented
+them through hands-on frontend development.
 
 **Focus Areas**
 
 - User interface design
-- Layout and composition
 - Prototyping
+- Layout and composition
 - Frontend implementation
 
 </td>
-
 </tr>
 
 <tr>
@@ -248,7 +274,7 @@ experimentation and structured output evaluation.
 - Prompt engineering
 - AI response evaluation
 - Instruction-following analysis
-- AI-assisted productivity
+- Workflow optimization
 
 </td>
 
@@ -256,8 +282,8 @@ experimentation and structured output evaluation.
 
 ### 🎬 Visual Content & Multimedia
 
-Created visual content and videos supporting college
-events, promotion and public relations.
+Produced video and visual content supporting
+college events, promotion and public relations.
 
 **Focus Areas**
 
@@ -270,6 +296,8 @@ events, promotion and public relations.
 </tr>
 
 </table>
+
+---
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -284,10 +312,12 @@ events, promotion and public relations.
 ### Artificial Intelligence & Machine Learning
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![CTranslate2](https://img.shields.io/badge/CTranslate2-312e81?style=for-the-badge)
 
 ### Development & Infrastructure
 
@@ -298,8 +328,13 @@ events, promotion and public relations.
 ![REST API](https://img.shields.io/badge/REST%20API-0891b2?style=for-the-badge)
 ![OAuth](https://img.shields.io/badge/OAuth%202.0-312e81?style=for-the-badge)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
 ### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma&theme=dark"/>
+
+<br/>
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
@@ -314,49 +349,107 @@ events, promotion and public relations.
 
 </div>
 
-<!-- ==================== EXPERIENCE ==================== -->
-
-## 🏆 Leadership & Campus Activities
-
-### 🤖 Core Team Member — Robotics Club
-
-- Contributing to technical initiatives and club activities.
-- Collaborating on events and workshops.
-- Exploring robotics and engineering applications.
-- Developing teamwork and organizational skills.
-
-### 🎭 Core Team Member — Culture Team
-
-- Supporting public relations and student engagement.
-- Coordinating communication and event outreach.
-- Creating visual and promotional content.
-- Working collaboratively across campus initiatives.
-
-### 💡 Organizer — Tech Introduction Event
-
-- Independently organized a technology introduction event.
-- Contributed to technical awareness and student engagement.
+---
 
 <!-- ==================== EDUCATION ==================== -->
 
 ## 🎓 Education
 
-<div align="center">
+<table>
+
+<tr>
+<td width="15%" align="center">
+
+### 🏛️
+
+</td>
+
+<td width="85%">
 
 ### Indian Institute of Information Technology, Kalyani
 
 **Bachelor of Technology — Computer Science & Engineering**
 
-2025 — 2029
+2025 – 2029
 
 ![CGPA](https://img.shields.io/badge/CGPA-8.5%20%2F%2010-7c3aed?style=for-the-badge)
 ![Degree](https://img.shields.io/badge/Degree-B.Tech%20CSE-312e81?style=for-the-badge)
 
-</div>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+### 🏫
+
+</td>
+
+<td>
+
+### Indian Convent School
+
+**Higher Secondary Education — Class XII**
+
+2024
+
+![Percentage](https://img.shields.io/badge/Percentage-86.8%25-0891b2?style=for-the-badge)
+![Qualification](https://img.shields.io/badge/Qualification-Class%20XII-312e81?style=for-the-badge)
+
+</td>
+</tr>
+
+</table>
+
+---
+
+<!-- ==================== EXPERIENCE ==================== -->
+
+## 🏆 Leadership & Campus Activities
+
+<table>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Robotics Club
+
+**Core Team Member**
+
+- Supporting technical initiatives and club activities.
+- Collaborating on events and workshops.
+- Exploring robotics and engineering applications.
+- Developing teamwork and organizational skills.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🎭 Culture Team
+
+**Core Team Member**
+
+- Supporting public relations and student engagement.
+- Coordinating communication and event outreach.
+- Creating promotional and visual content.
+- Collaborating across campus initiatives.
+
+</td>
+</tr>
+
+</table>
+
+### 💡 Organizer — Tech Introduction Event
+
+Independently organized a technology introduction event,
+contributing to technical awareness, student engagement
+and collaborative learning.
+
+---
 
 <!-- ==================== LEARNING ==================== -->
 
-## 🧭 My Learning Universe
+## 🧭 Learning & Exploration
 
 ```mermaid
 mindmap
@@ -366,14 +459,13 @@ mindmap
       Generative AI
       LLMs
       AI Agents
-      AI Evaluation
     Development
       Frontend
       Backend
       APIs
       Databases
       System Design
-    Creativity
+    Creative Technology
       UI UX Design
       Figma
       Video Editing
@@ -383,92 +475,35 @@ mindmap
       Automation
       Algorithms
       Problem Solving
-    Leadership
-      Public Relations
-      Event Management
-      Teamwork
-      Communication
 ```
+
+---
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Danisht24-hub&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=a78bfa"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Danisht24-hub&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=a78bfa&bg_color=0d1117" alt="GitHub Statistics"/>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danisht24-hub&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa"/>
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danisht24-hub&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa&bg_color=0d1117" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Danisht24-hub&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Danisht24-hub&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
-<!-- ==================== CONTRIBUTIONS ==================== -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Danisht24-hub&bg_color=0d1117&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&hide_border=true"/>
-
-</div>
-
-<!-- ==================== PHILOSOPHY ==================== -->
-
-## 💡 My Philosophy
-
-<div align="center">
-
-```text
-
-    CURIOSITY
-        │
-        ▼
-    EXPLORATION
-        │
-        ▼
-    KNOWLEDGE
-        │
-        ▼
-    EXPERIMENTATION
-        │
-        ▼
-    CREATION
-        │
-        ▼
-    CONTINUOUS IMPROVEMENT
-
-```
-
-**I don't want to limit myself to one field.  
-I want to explore, understand and build across the
-possibilities of computer science.**
-
-</div>
-
-<!-- ==================== CONTACT ==================== -->
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Danisht24--hub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danisht24-hub)
-
-<br/><br/>
-
-Open to learning, collaborating, discussing new technologies,
-and contributing to meaningful projects.
-
-</div>
+---
 
 <!-- ==================== FOOTER ==================== -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Stay+Curious.;Keep+Learning.;Build+Something+Meaningful.;The+Journey+Has+Just+Begun." alt="Footer"/>
+### Open to learning, collaboration and new opportunities.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Artificial+Intelligence.;Software+Engineering.;Creative+Technology.;Always+Exploring." alt="Footer"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:312e81,100:7c3aed&height=130&section=footer"/>
 
